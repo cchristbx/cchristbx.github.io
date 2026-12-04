@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>类似看巴士gv平台_同类型视频平台对比_华语短片与纪录影像社区</title>
+<meta name="description" content="类似看巴士gv平台是面向华语短片、纪录影像与独立创作的视频社区，提供平台横向对比、片单精选、新人创作单元与观影路径指南，适合想找同类平台、按题材挑选片源与了解创作生态的观众。">
+<meta name="keywords" content="短片平台对比,纪录影像社区,独立创作者片单,同性题材短片,华语影像平台">
+<style>
+:root{
+  --ink:#151a21;
+  --ink-2:#39424f;
+  --ink-3:#66707e;
+  --line:#e2e6ec;
+  --line-2:#eef1f5;
+  --bg:#f6f7f9;
+  --panel:#ffffff;
+  --brand:#1f5f5b;
+  --brand-2:#2b8a7f;
+  --brand-soft:#e6f2f0;
+  --accent:#c2503a;
+  --accent-soft:#fbeae6;
+  --gold:#a8792a;
+  --radius:12px;
+  --radius-s:8px;
+  --shadow:0 1px 2px rgba(21,26,33,.05),0 8px 24px -12px rgba(21,26,33,.14);
+  --shadow-s:0 1px 2px rgba(21,26,33,.06);
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sticky-h:96px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);
+  font-size:15px;line-height:1.7;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 16px)}
+
+/* ===== 吸顶公告条 ===== */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#14403d,#1f5f5b 55%,#2b8a7f);
+  color:#eaf5f3;font-size:13px;
+}
+.notice-inner{
+  max-width:1360px;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:12px;min-height:38px;
+}
+.notice-tag{
+  flex:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:2px 9px;border-radius:999px;font-size:11.5px;letter-spacing:.04em;
+}
+.notice-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-text b{color:#fff;font-weight:700}
+.notice-inner a{color:#cdeae4;border-bottom:1px dashed rgba(205,234,228,.5);padding-bottom:1px}
+.notice-inner a:hover{color:#fff}
+
+/* ===== 页头 ===== */
+.site-header{
+  position:sticky;top:38px;z-index:55;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1360px;margin:0 auto;padding:0 20px;
+  min-height:58px;display:flex;align-items:center;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{
+  width:34px;height:34px;border-radius:9px;flex:none;
+  background:linear-gradient(145deg,#2b8a7f,#14403d);
+  display:grid;place-items:center;box-shadow:var(--shadow-s);
+}
+.brand-mark svg{width:20px;height:20px}
+.brand-name{font-size:16px;font-weight:800;letter-spacing:.01em;line-height:1.2}
+.brand-name small{display:block;font-size:10.5px;font-weight:500;color:var(--ink-3);letter-spacing:.14em}
+.main-nav{display:flex;align-items:center;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav a{
+  padding:7px 11px;border-radius:8px;font-size:14px;color:var(--ink-2);white-space:nowrap;
+}
+.main-nav a:hover{background:var(--line-2);color:var(--ink)}
+.header-actions{display:flex;align-items:center;gap:8px;flex:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border-radius:9px;padding:8px 15px;font-size:13.5px;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:.15s;
+}
+.btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.btn-primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn-primary:hover{background:#174945;border-color:#174945;color:#fff}
+.menu-toggle{display:none}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(43,138,127,.20),transparent 70%),
+    radial-gradient(600px 300px at 8% 110%,rgba(194,80,58,.12),transparent 70%),
+    #0f2f2c;
+  color:#eaf5f3;
+}
+.hero-inner{
+  max-width:1360px;margin:0 auto;padding:52px 20px 56px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.1em;
+  color:#9fd8cd;border:1px solid rgba(159,216,205,.35);border-radius:999px;padding:4px 12px;margin-bottom:18px;
+}
+.hero-kicker .dot{width:6px;height:6px;border-radius:50%;background:#5fd4bf;box-shadow:0 0 0 3px rgba(95,212,191,.22)}
+.hero h1{
+  font-size:clamp(30px,4.4vw,46px);letter-spacing:-.01em;color:#fff;margin-bottom:16px;
+}
+.hero h1 em{font-style:normal;color:#7fdcc9}
+.hero-lead{font-size:15.5px;color:#bcd8d3;max-width:52ch;margin-bottom:24px}
+.hero-lead b{color:#fff;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.hero-actions .btn{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.24);color:#eaf5f3}
+.hero-actions .btn:hover{background:rgba(255,255,255,.18);color:#fff}
+.hero-actions .btn-primary{background:#5fd4bf;border-color:#5fd4bf;color:#0f2f2c}
+.hero-actions .btn-primary:hover{background:#7fe4d1;color:#0f2f2c}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;border-top:1px solid rgba(255,255,255,.14);padding-top:20px}
+.hero-stats div strong{display:block;font-size:21px;color:#fff;font-weight:800;letter-spacing:-.01em}
+.hero-stats div span{font-size:12.5px;color:#93b9b2}
+
+/* 首屏视觉：原创 SVG 胶片墙 */
+.hero-visual{position:relative;min-height:300px}
+.hero-visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
+.hero-badge{
+  position:absolute;right:2%;bottom:-6px;
+  background:rgba(15,47,44,.82);border:1px solid rgba(127,220,201,.35);
+  border-radius:10px;padding:9px 13px;font-size:12px;color:#cdeae4;backdrop-filter:blur(6px);
+}
+.hero-badge b{color:#7fdcc9}
+
+/* ===== 布局 ===== */
+.layout{
+  max-width:1360px;margin:0 auto;padding:30px 20px 10px;
+  display:grid;grid-template-columns:184px minmax(0,1fr) 250px;gap:28px;align-items:start;
+}
+.channel-rail{position:sticky;top:calc(var(--sticky-h) + 16px)}
+.rail-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 12px;box-shadow:var(--shadow-s)}
+.rail-title{font-size:11.5px;letter-spacing:.12em;color:var(--ink-3);padding:0 6px 10px;font-weight:600}
+.channel-list a{
+  display:flex;align-items:center;gap:9px;padding:7px 8px;border-radius:8px;font-size:13.8px;color:var(--ink-2);
+}
+.channel-list a:hover{background:var(--brand-soft);color:var(--brand)}
+.channel-list a .ci{
+  width:22px;height:22px;border-radius:6px;flex:none;display:grid;place-items:center;
+  background:var(--line-2);font-size:11px;font-weight:700;color:var(--ink-3);
+}
+.channel-list a:hover .ci{background:#fff;color:var(--brand)}
+.channel-list a.active{background:var(--brand-soft);color:var(--brand);font-weight:600}
+.channel-list a.active .ci{background:var(--brand);color:#fff}
+.rail-note{margin-top:12px;border-top:1px dashed var(--line);padding:12px 6px 2px;font-size:12.5px;color:var(--ink-3);line-height:1.65}
+
+.main-col{min-width:0}
+.aside-col{position:sticky;top:calc(var(--sticky-h) + 16px);display:flex;flex-direction:column;gap:18px}
+
+/* ===== 通用板块 ===== */
+.section{margin-bottom:34px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.section-head h2{font-size:20px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.section-head h2::before{content:"";width:4px;height:19px;border-radius:2px;background:linear-gradient(180deg,var(--brand-2),var(--brand));flex:none}
+.section-sub{font-size:13px;color:var(--ink-3);margin-top:3px}
+.section-more{font-size:13px;color:var(--brand);font-weight:600;white-space:nowrap}
+.section-more:hover{text-decoration:underline}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-s)}
+
+/* 概览 */
+.overview{padding:24px 26px}
+.overview p{color:var(--ink-2);margin-bottom:13px}
+.overview p:last-child{margin-bottom:0}
+.overview b{color:var(--ink);font-weight:600}
+.overview .kv{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.kv span{background:var(--brand-soft);color:var(--brand);font-size:12.5px;padding:4px 11px;border-radius:999px;font-weight:600}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.18s;box-shadow:var(--shadow-s)}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#cfd8e2}
+.card-cover{position:relative;aspect-ratio:4/3;background:var(--line-2);overflow:hidden}
+.card-cover img{width:100%;height:100%;object-fit:cover}
+.card-badge{
+  position:absolute;left:9px;top:9px;background:rgba(15,47,44,.86);color:#cdeae4;
+  font-size:11px;padding:3px 8px;border-radius:6px;font-weight:600;letter-spacing:.03em;
+}
+.card-score{
+  position:absolute;right:9px;bottom:9px;background:rgba(255,255,255,.94);color:var(--gold);
+  font-size:12px;font-weight:800;padding:2px 8px;border-radius:6px;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:15px;line-height:1.45}
+.card-body h3:hover{color:var(--brand)}
+.card-tags{display:flex;flex-wrap:wrap;gap:5px}
+.card-tags span{font-size:11.5px;color:var(--ink-3);background:var(--line-2);padding:2px 7px;border-radius:5px}
+.card-desc{font-size:13px;color:var(--ink-3);line-height:1.62;flex:1}
+.card-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);border-top:1px solid var(--line-2);padding-top:8px}
+.card-meta b{color:var(--accent);font-weight:700}
+
+/* 更新流 */
+.updates{padding:6px 0}
+.update-item{display:flex;gap:12px;padding:12px 20px;border-bottom:1px solid var(--line-2);align-items:flex-start}
+.update-item:last-child{border-bottom:none}
+.update-time{flex:none;font-size:12px;color:var(--ink-3);width:56px;font-variant-numeric:tabular-nums;padding-top:2px}
+.update-dot{flex:none;width:7px;height:7px;border-radius:50%;background:var(--brand-2);margin-top:7px}
+.update-body{min-width:0;flex:1}
+.update-body strong{font-size:14px;font-weight:600}
+.update-body strong:hover{color:var(--brand)}
+.update-body p{font-size:12.8px;color:var(--ink-3);margin-top:1px}
+.update-tag{font-size:11px;padding:1px 7px;border-radius:5px;background:var(--accent-soft);color:var(--accent);margin-left:7px;font-weight:600;white-space:nowrap}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px}
+.cat-item{
+  display:flex;flex-direction:column;gap:3px;padding:14px 15px;border-radius:var(--radius-s);
+  background:var(--panel);border:1px solid var(--line);transition:.15s;box-shadow:var(--shadow-s);
+}
+.cat-item:hover{border-color:var(--brand-2);background:var(--brand-soft)}
+.cat-item strong{font-size:14px}
+.cat-item span{font-size:12px;color:var(--ink-3)}
+.cat-item:hover strong{color:var(--brand)}
+
+/* 深度解析 */
+.deep{padding:26px 28px}
+.deep h2{margin-bottom:6px}
+.deep .deep-lead{font-size:13.5px;color:var(--ink-3);margin-bottom:18px}
+.deep h3{font-size:16px;margin:22px 0 8px;color:var(--brand);display:flex;align-items:center;gap:8px}
+.deep h3::before{content:"";width:6px;height:6px;border-radius:2px;background:var(--brand-2);transform:rotate(45deg)}
+.deep p{color:var(--ink-2);margin-bottom:10px}
+.deep ul{margin:6px 0 12px;display:flex;flex-direction:column;gap:7px}
+.deep ul li{position:relative;padding-left:18px;color:var(--ink-2);font-size:14px}
+.deep ul li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;border:1.5px solid var(--brand-2)}
+.deep b{color:var(--ink);font-weight:600}
+.compare-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:13.5px}
+.compare-table th,.compare-table td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+.compare-table th{background:var(--line-2);font-weight:700;color:var(--ink);white-space:nowrap}
+.compare-table td{color:var(--ink-2)}
+
+/* 体验指南：编号步骤 */
+.steps{display:flex;flex-direction:column;gap:0;padding:8px 0}
+.step{display:flex;gap:16px;padding:16px 24px;border-bottom:1px solid var(--line-2)}
+.step:last-child{border-bottom:none}
+.step-num{
+  flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:14px;
+}
+.step h3{font-size:14.5px;margin-bottom:3px}
+.step p{font-size:13.3px;color:var(--ink-3)}
+
+/* FAQ */
+.faq{padding:8px 22px 14px}
+.faq details{border-bottom:1px solid var(--line-2);padding:13px 0}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  list-style:none;cursor:pointer;font-weight:600;font-size:14.5px;display:flex;gap:10px;align-items:flex-start;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:none;width:20px;height:20px;border-radius:6px;background:var(--line-2);
+  color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:14px;margin-top:1px;
+}
+.faq details[open] summary::before{content:"−";background:var(--brand);color:#fff}
+.faq details[open] summary{color:var(--brand)}
+.faq .answer{font-size:13.5px;color:var(--ink-2);padding:8px 0 2px 30px;line-height:1.7}
+
+/* 评论 */
+.comments{padding:16px 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:14px}
+.comment{background:var(--bg);border:1px solid var(--line-2);border-radius:var(--radius-s);padding:12px 14px}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;flex:none}
+.comment-head strong{font-size:13px}
+.comment-head span{font-size:11.5px;color:var(--ink-3);margin-left:auto}
+.comment p{font-size:13.2px;color:var(--ink-2);line-height:1.65}
+.comment p em{font-style:normal;color:var(--brand);font-weight:600}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.news-card{display:flex;gap:13px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);padding:12px;transition:.15s;box-shadow:var(--shadow-s)}
+.news-card:hover{border-color:#cfd8e2;box-shadow:var(--shadow)}
+.news-thumb{width:92px;height:70px;border-radius:7px;overflow:hidden;flex:none;background:var(--line-2)}
+.news-thumb img{width:100%;height:100%;object-fit:cover}
+.news-card h3{font-size:14px;line-height:1.45;margin-bottom:4px}
+.news-card .date{font-size:11.5px;color:var(--ink-3);margin-bottom:3px}
+.news-card p{font-size:12.6px;color:var(--ink-3);line-height:1.55}
+
+/* 相关推荐：标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px;padding:18px 20px}
+.tag-index a{
+  font-size:13px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink-2);transition:.15s;
+}
+.tag-index a:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 榜单 */
+.charts{padding:6px 0}
+.chart-row{display:flex;align-items:center;gap:12px;padding:11px 20px;border-bottom:1px solid var(--line-2)}
+.chart-row:last-child{border-bottom:none}
+.chart-rank{flex:none;width:22px;font-weight:800;font-size:14px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.chart-row:nth-child(1) .chart-rank{color:var(--accent)}
+.chart-row:nth-child(2) .chart-rank{color:var(--gold)}
+.chart-row:nth-child(3) .chart-rank{color:var(--brand-2)}
+.chart-name{flex:1;min-width:0;font-size:14px;font-weight:600}
+.chart-name small{display:block;font-size:11.8px;color:var(--ink-3);font-weight:400}
+.chart-val{flex:none;font-size:12.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* ===== 侧栏 ===== */
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 16px;box-shadow:var(--shadow-s)}
+.side-title{font-size:13px;font-weight:700;letter-spacing:.05em;color:var(--ink);margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.side-title::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--brand-2)}
+.side-list li{display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed var(--line-2);font-size:13px}
+.side-list li:last-child{border-bottom:none}
+.side-list .si{flex:none;width:18px;height:18px;border-radius:5px;background:var(--brand-soft);color:var(--brand);font-size:11px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.side-list a{color:var(--ink-2);line-height:1.5}
+.side-list a:hover{color:var(--brand)}
+.side-list small{color:var(--ink-3)}
+.creator-quote{font-size:13px;color:var(--ink-2);line-height:1.7;border-left:3px solid var(--brand-2);padding-left:11px;margin-bottom:10px}
+.creator-by{font-size:12px;color:var(--ink-3)}
+.search-box{display:flex;gap:7px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;
+  font-family:inherit;color:var(--ink);background:var(--bg);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.search-btn{border:none;background:var(--brand);color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:600}
+.search-result{margin-top:10px;font-size:12.5px;color:var(--ink-3);display:none}
+.search-result.show{display:block}
+.search-result b{color:var(--brand)}
+
+/* ===== 页尾 ===== */
+.site-footer{background:#122c2a;color:#a9c4bf;margin-top:16px}
+.footer-inner{max-width:1360px;margin:0 auto;padding:44px 20px 26px}
+.footer-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-brand .brand-name{color:#fff}
+.footer-brand .brand-name small{color:#7fa8a2}
+.footer-brand p{font-size:13px;line-height:1.75;margin-top:12px;max-width:34ch;color:#8fb0ab}
+.footer-col h4{font-size:13px;color:#dcece9;margin-bottom:11px;letter-spacing:.04em}
+.footer-col li{margin-bottom:7px}
+.footer-col a{font-size:13px;color:#96b6b1}
+.footer-col a:hover{color:#7fdcc9}
+.footer-bottom{padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:12.3px;color:#7c9d98;line-height:1.7}
+.footer-bottom a:hover{color:#7fdcc9}
+
+/* ===== 响应式 ===== */
+@media (max-width:1180px){
+  .layout{grid-template-columns:168px minmax(0,1fr);}
+  .aside-col{position:static;grid-column:1 / -1;display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:18px;align-items:start}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:40px 20px 42px}
+  .hero-visual{max-width:520px;min-height:0}
+  .menu-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:8px 14px 14px;gap:2px;box-shadow:var(--shadow);
+    display:none;max-height:60vh;overflow:auto;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:10px 12px;font-size:14.5px}
+  .header-actions .btn:not(.menu-toggle){display:none}
+  .footer-top{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:740px){
+  :root{--sticky-h:92px}
+  .notice-inner{padding:0 14px;min-height:34px;font-size:12px;gap:8px}
+  .notice-text{white-space:normal;line-height:1.4;max-height:2.8em;overflow:hidden}
+  .header-inner{padding:0 14px;min-height:52px;gap:10px}
+  .brand-name{font-size:15px}
+  .layout{grid-template-columns:1fr;padding:20px 14px 6px;gap:22px}
+  .channel-rail{position:static}
+  .channel-list{display:flex;flex-wrap:wrap;gap:6px}
+  .channel-list a{padding:6px 10px;border:1px solid var(--line);border-radius:999px;font-size:13px}
+  .channel-list a .ci{display:none}
+  .rail-note{display:none}
+  .overview,.deep{padding:20px 18px}
+  .comments{grid-template-columns:1fr;padding:14px}
+  .news-list{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+  .card-body{padding:11px 11px 13px}
+  .card-body h3{font-size:14px}
+  .card-desc{font-size:12.3px}
+  .update-item{padding:11px 16px}
+  .update-time{width:44px;font-size:11.5px}
+  .step{padding:14px 16px;gap:12px}
+  .faq{padding:6px 16px 12px}
+  .hero-stats{gap:18px}
+  .hero-stats div strong{font-size:18px}
+  .footer-inner{padding:34px 16px 22px}
+  .footer-top{grid-template-columns:1fr;gap:22px}
+  .aside-col{grid-template-columns:1fr}
+  .tag-index{padding:14px 16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar">
+  <div class="notice-inner">
+    <span class="notice-tag">本周更新</span>
+    <span class="notice-text"><b>12 月第 1 周</b>新增 9 部华语短片与 3 部纪录影像，平台对比表补入「幕间放映室」「拾光影像」两个新站点，<a href="#updates">查看更新条目</a></span>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="类似看巴士gv平台 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#eaf5f3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.5" y="5" width="14" height="14" rx="2.5"/>
+          <path d="M16.5 10.2l5-2.9v9.4l-5-2.9z"/>
+          <path d="M6 9.5h4M6 12.5h3"/>
+        </svg>
+      </span>
+      <span class="brand-name">类似看巴士gv平台<small>SHORT FILM & DOC</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">片单精选</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类入口</a>
+      <a href="#deep">平台对比</a>
+      <a href="#guide">观影路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">观众评论</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn" href="#news">影像资讯</a>
+      <a class="btn btn-primary" href="#picks">浏览片单</a>
+      <button class="btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-kicker"><span class="dot"></span>华语短片 · 纪录影像 · 独立创作</span>
+      <h1>类似看巴士gv平台</h1>
+      <p class="hero-lead">一份持续维护的<b>同类型视频平台横向参考</b>：从同性题材短片、城市纪录到独立创作者实验片，记录各站点的片源结构、更新节奏与观看门槛，帮你判断哪一类内容该在哪里看。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#deep">查看平台对比</a>
+        <a class="btn" href="#picks">本周片单精选</a>
+        <a class="btn" href="#guide">第一次怎么选</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>14</strong><span>收录同类型平台</span></div>
+        <div><strong>236</strong><span>短片与纪录条目</span></div>
+        <div><strong>9</strong><span>本周新增片源</span></div>
+        <div><strong>每周三</strong><span>对比表更新</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#2b8a7f"/><stop offset="1" stop-color="#14403d"/>
+          </linearGradient>
+          <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#c2503a"/><stop offset="1" stop-color="#a8792a"/>
+          </linearGradient>
+        </defs>
+        <rect x="14" y="26" width="250" height="150" rx="12" fill="url(#g1)" opacity=".9"/>
+        <rect x="34" y="46" width="210" height="110" rx="6" fill="#0f2f2c" opacity=".55"/>
+        <path d="M120 80l46 26-46 26z" fill="#7fdcc9"/>
+        <rect x="150" y="120" width="256" height="160" rx="12" fill="#eaf5f3" opacity=".1" stroke="#7fdcc9" stroke-opacity=".45"/>
+        <rect x="170" y="140" width="216" height="86" rx="5" fill="#7fdcc9" opacity=".14"/>
+        <circle cx="196" cy="164" r="9" fill="#7fdcc9" opacity=".85"/>
+        <rect x="214" y="158" width="110" height="6" rx="3" fill="#7fdcc9" opacity=".6"/>
+        <rect x="214" y="172" width="70" height="5" rx="2.5" fill="#7fdcc9" opacity=".35"/>
+        <rect x="170" y="240" width="96" height="24" rx="6" fill="url(#g2)" opacity=".85"/>
+        <rect x="278" y="240" width="60" height="24" rx="6" fill="#7fdcc9" opacity=".3"/>
+        <g opacity=".55" stroke="#7fdcc9" stroke-width="1.4">
+          <path d="M14 196h250M14 210h180"/>
+        </g>
+        <circle cx="330" cy="70" r="4" fill="#c2503a"/>
+        <circle cx="360" cy="96" r="3" fill="#7fdcc9" opacity=".7"/>
+        <circle cx="296" cy="44" r="2.6" fill="#a8792a"/>
+      </svg>
+      <div class="hero-badge">对比表已收录 <b>14</b> 个站点 · 每周三更新</div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏布局 -->
+<div class="layout">
+
+  <!-- 左频道索引 -->
+  <aside class="channel-rail" aria-label="频道索引">
+    <div class="rail-card">
+      <div class="rail-title">频道索引</div>
+      <nav class="channel-list">
+        <a class="active" href="#overview"><span class="ci">概</span>领域概览</a>
+        <a href="#picks"><span class="ci">选</span>片单精选</a>
+        <a href="#updates"><span class="ci">新</span>最新更新</a>
+        <a href="#categories"><span class="ci">类</span>分类入口</a>
+        <a href="#deep"><span class="ci">比</span>平台对比</a>
+        <a href="#guide"><span class="ci">路</span>观影路径</a>
+        <a href="#faq"><span class="ci">问</span>常见问答</a>
+        <a href="#comments"><span class="ci">评</span>观众评论</a>
+        <a href="#news"><span class="ci">讯</span>影像资讯</a>
+        <a href="#related"><span class="ci">荐</span>相关方向</a>
+        <a href="#charts"><span class="ci">榜</span>本周榜单</a>
+      </nav>
+      <div class="rail-note">对比信息按公开可查的片源结构与更新记录整理，随站点调整同步修订。</div>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main-col">
+
+    <!-- 1 领域概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <h2>华语短片与纪录影像的观看版图</h2>
+        <span class="section-sub">从题材、片长到站点结构</span>
+      </div>
+      <div class="panel overview">
+        <p>以同性题材短片、城市纪录和独立创作为核心的视频社区，近三年在片源结构上分出三种明显方向：一类以<b>剧情短片</b>为主，单集 12—25 分钟，强调叙事完成度；一类以<b>纪录影像</b>为主，偏好人物跟拍与城市空间观察，单部 40 分钟以上；还有一类是<b>创作者自发布实验片</b>，形式零散但更新最勤。</p>
+        <p>目前值得优先关注的具体方向包括：以跨性别者日常为主题的《衣柜外的春天》、记录沿海渔村迁移的《潮线以北》、聚焦县城青年夜生活的《十点半以后》，以及由独立团队连续更新的《城市切片》系列。它们分别代表了剧情、纪录和系列短片三条主要路径。</p>
+        <p>同类型平台之间的差别，主要不在片库总量，而在<b>更新节奏</b>、<b>是否标注创作年份</b>、<b>是否提供导演阐述</b>和<b>字幕语种</b>四项。这四项直接决定一个条目值不值得投入时间，也决定了你在不同站点之间如何分配注意力。</p>
+        <div class="kv">
+          <span>剧情短片</span><span>纪录影像</span><span>实验影像</span><span>创作者自发布</span><span>导演阐述</span><span>多语字幕</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 片单精选 -->
+    <section class="section" id="picks">
+      <div class="section-head">
+        <h2>本周片单精选</h2>
+        <a class="section-more" href="#charts">看本周榜单 →</a>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/yigui-chuntian12/400/300" alt="短片《衣柜外的春天》封面，室内光线下的衣柜与人物剪影" width="400" height="300" loading="lazy">
+            <span class="card-badge">剧情短片</span>
+            <span class="card-score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>衣柜外的春天</h3>
+            <div class="card-tags"><span>跨性别</span><span>家庭关系</span><span>22 分钟</span></div>
+            <p class="card-desc">一位跨性别女性回到南方老家过年，七天里与母亲围绕一件旧外套反复试探。叙事克制，结尾不提供和解，值得注意其对沉默场景的处理。</p>
+            <div class="card-meta"><span>导演：林知远</span><b>本周第 1</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/chaoxian-yibei08/400/300" alt="纪录影像《潮线以北》封面，退潮后的滩涂与远处渔村" width="400" height="300" loading="lazy">
+            <span class="card-badge">纪录影像</span>
+            <span class="card-score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>潮线以北</h3>
+            <div class="card-tags"><span>渔村迁移</span><span>长镜头</span><span>68 分钟</span></div>
+            <p class="card-desc">跟拍三个即将整体搬迁的渔村家庭，全片几乎不使用配乐，靠潮汐声与方言对话推进。适合想看非虚构影像如何处理「离开」这一具体动作的观众。</p>
+            <div class="card-meta"><span>出品：拾光影像</span><b>编辑推荐</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/shidian-ban03/400/300" alt="短片《十点半以后》封面，县城夜宵摊的灯光与人群" width="400" height="300" loading="lazy">
+            <span class="card-badge">城市纪录</span>
+            <span class="card-score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>十点半以后</h3>
+            <div class="card-tags"><span>县城青年</span><span>夜生活</span><span>45 分钟</span></div>
+            <p class="card-desc">拍摄湖南一座县城的夜宵摊与台球厅，记录五个二十岁上下的年轻人如何安排夜晚。素材密度高，对白原生，能听到大量地方口语。</p>
+            <div class="card-meta"><span>导演：周野</span><b>新片上线</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/chengshi-qiepian21/400/300" alt="系列短片《城市切片》封面，地铁站台与行人流动轨迹" width="400" height="300" loading="lazy">
+            <span class="card-badge">系列短片</span>
+            <span class="card-score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>城市切片：地铁末班</h3>
+            <div class="card-tags"><span>系列更新</span><span>公共交通</span><span>16 分钟</span></div>
+            <p class="card-desc">系列第 9 集，视角放在末班地铁的清洁工与夜归乘客之间。每集独立成篇，单看无门槛，适合第一次接触该系列的观众从这集进入。</p>
+            <div class="card-meta"><span>更新：第 9 集</span><b>连载中</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/wuyue-haitan15/400/300" alt="短片《五月海滩》封面，空荡海滩与两人并肩背影" width="400" height="300" loading="lazy">
+            <span class="card-badge">同性题材</span>
+            <span class="card-score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>五月海滩</h3>
+            <div class="card-tags"><span>双男主</span><span>夏日</span><span>28 分钟</span></div>
+            <p class="card-desc">两个高中同学在毕业前的最后一个夏天相遇于同一片海滩，全片以对话为主，几乎没有配乐。被讨论最多的是一段长达六分钟的无剪辑长镜头。</p>
+            <div class="card-meta"><span>导演：苏禾</span><b>口碑上升</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/huajia-lou17/400/300" alt="实验影像《画家的楼》封面，旧居民楼外立面与晾衣绳" width="400" height="300" loading="lazy">
+            <span class="card-badge">实验影像</span>
+            <span class="card-score">7.6</span>
+          </div>
+          <div class="card-body">
+            <h3>画家的楼</h3>
+            <div class="card-tags"><span>实验</span><span>旧城改造</span><span>34 分钟</span></div>
+            <p class="card-desc">以一位即将搬离的老画家为线索，把旧居民楼的楼道、阳台、晾衣绳拍成静止构图序列。形式感强，节奏偏慢，适合对影像语言本身感兴趣的观众。</p>
+            <div class="card-meta"><span>出品：幕间放映室</span><b>小众佳作</b></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="updates">
+      <div class="section-head">
+        <h2>最新更新与动态</h2>
+        <span class="section-sub">12 月 1 日 — 12 月 3 日</span>
+      </div>
+      <div class="panel updates">
+        <div class="update-item">
+          <span class="update-time">12-03</span><span class="update-dot"></span>
+          <div class="update-body"><strong>《衣柜外的春天》上线导演阐述<span class="update-tag">新增</span></strong><p>正文约 1800 字，说明片中旧外套道具的来源与拍摄顺序。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-03</span><span class="update-dot"></span>
+          <div class="update-body"><strong>《城市切片》第 9 集「地铁末班」发布<span class="update-tag">系列</span></strong><p>片长 16 分钟，为该系列目前最短一集，附英文字幕。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-02</span><span class="update-dot"></span>
+          <div class="update-body"><strong>平台对比表补入「幕间放映室」</strong><p>该站以实验影像为主，标注创作年份与拍摄器材，片库约 60 条。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-02</span><span class="update-dot"></span>
+          <div class="update-body"><strong>《潮线以北》加开一场线上放映<span class="update-tag">活动</span></strong><p>12 月 6 日 20:00，映后设 30 分钟导演问答，需提前登记。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-01</span><span class="update-dot"></span>
+          <div class="update-body"><strong>「拾光影像」调整更新节奏</strong><p>纪录影像由每月两更改为每周一更，12 月起执行。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-01</span><span class="update-dot"></span>
+          <div class="update-body"><strong>《十点半以后》上线第二版字幕<span class="update-tag">修订</span></strong><p>修正方言段落 27 处听译，新增粤语字幕轨。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-30</span><span class="update-dot"></span>
+          <div class="update-body"><strong>《五月海滩》进入本周口碑上升榜</strong><p>讨论集中在长镜头调度与结尾留白处理。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-29</span><span class="update-dot"></span>
+          <div class="update-body"><strong>新站「南岸影像」开放公测<span class="update-tag">新站</span></strong><p>首批上架 18 部华语短片，以同性题材与青春叙事为主。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-29</span><span class="update-dot"></span>
+          <div class="update-body"><strong>《画家的楼》补入创作手记</strong><p>含 12 张现场工作照与器材清单，适合研究低成本拍摄的观众。</p></div>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-28</span><span class="update-dot"></span>
+          <div class="update-body"><strong>年度片单专题开始征集</strong><p>面向创作者与观众同时开放，截止 12 月 20 日。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="section" id="categories">
+      <div class="section-head">
+        <h2>按类型进入</h2>
+        <span class="section-sub">八个常用筛选项</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#picks"><strong>同性题材短片</strong><span>双男主、跨性别、青春</span></a>
+        <a class="cat-item" href="#picks"><strong>城市纪录</strong><span>县城、夜生活、公共交通</span></a>
+        <a class="cat-item" href="#picks"><strong>家庭与代际</strong><span>返乡、母女、旧屋</span></a>
+        <a class="cat-item" href="#picks"><strong>实验影像</strong><span>静止构图、无对白</span></a>
+        <a class="cat-item" href="#picks"><strong>创作者自发布</strong><span>更新最勤、形式零散</span></a>
+        <a class="cat-item" href="#picks"><strong>系列短片</strong><span>单集独立、可跳看</span></a>
+        <a class="cat-item" href="#picks"><strong>方言影像</strong><span>粤语、湘语、闽南语</span></a>
+        <a class="cat-item" href="#picks"><strong>映后与导演阐述</strong><span>问答、手记、器材清单</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="deep">
+      <div class="panel deep">
+        <h2>同类平台怎么比较：四个可核对的维度</h2>
+        <p class="deep-lead">判断一个站点是否适合自己，不必看片库总量，先核对下面四项具体信息。</p>
+
+        <h3>一、更新节奏是否稳定可预期</h3>
+        <p>稳定更新的站点通常会在固定栏目公布排期，例如「拾光影像」改为每周一更后，纪录影像的等待时间从一个月缩短到七天；而「幕间放映室」采取不定期上架，适合不追更新的观众。追更型观众应优先选择有明确排期的站点，否则容易反复打开却无新内容。</p>
+
+        <h3>二、是否标注创作年份与拍摄条件</h3>
+        <p>创作年份直接影响判断。同一导演 2019 年的学生作业与 2024 年的成熟作品，在预算、演员调度和声音处理上差距明显。愿意标注年份、器材和片长的站点，通常也更愿意提供导演阐述，这类信息能显著降低「看了十分钟才发现不合口味」的概率。</p>
+
+        <h3>三、字幕与语言支持</h3>
+        <ul>
+          <li><b>方言影像</b>：需确认是否提供听译字幕，无字幕的湘语、闽南语段落理解成本很高。</li>
+          <li><b>多语字幕</b>：有英文字幕的条目更适合分享给非中文观众。</li>
+          <li><b>字幕版本</b>：部分条目会在上线后修订听译，注意版本号与更新时间。</li>
+        </ul>
+
+        <h3>四、片源结构与策展逻辑</h3>
+        <p>不同站点的策展逻辑差别很大，下面这张对照表按常见类型整理，可作为选择起点：</p>
+        <table class="compare-table">
+          <thead>
+            <tr><th>站点类型</th><th>片源结构</th><th>适合的观众</th><th>常见短板</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>综合短片站</td><td>剧情、纪录、实验混合，条目多</td><td>想广泛浏览、找灵感</td><td>单条信息较浅，缺导演阐述</td></tr>
+            <tr><td>纪录影像专站</td><td>长片为主，单部 40 分钟以上</td><td>偏好非虚构、能接受慢节奏</td><td>更新慢，题材集中</td></tr>
+            <tr><td>创作者自发布社区</td><td>形式零散，更新最勤</td><td>关注新人和实验形式</td><td>完成度参差，需自行筛选</td></tr>
+            <tr><td>策展型小站</td><td>片库小但附手记与映后</td><td>想理解创作过程</td><td>片库有限，常需预约放映</td></tr>
+          </tbody>
+        </table>
+        <p>把这四项与自己的观看习惯对齐，通常比反复对比片库数量更有效。若你主要看同性题材剧情短片，优先核对第一项与第三项；若你更关注纪录影像，第二项与第四项的权重更高。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <h2>第一次观看的路径建议</h2>
+        <span class="section-sub">从片长和题材入手，而不是从片库总量</span>
+      </div>
+      <div class="panel steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <div><h3>先用 20 分钟以内的单集试水</h3><p>《城市切片》系列每集 16 分钟左右，单集独立成篇，能在较短时间内判断自己是否适应这类影像的节奏与拍摄方式。</p></div>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <div><h3>确认字幕与语言再决定投入</h3><p>方言影像先看是否带听译字幕。若条目无字幕且对白密集，理解成本会明显上升，可先换一部普通话对白的作品。</p></div>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <div><h3>按题材线索而非热度排序</h3><p>热度高的条目未必合口味。若你偏好家庭关系题材，可先看《衣柜外的春天》；若偏好城市空间，从《十点半以后》进入更顺。</p></div>
+        </div>
+        <div class="step">
+          <span class="step-num">4</span>
+          <div><h3>长片留到有整块时间时再看</h3><p>《潮线以北》68 分钟且几乎无配乐，中断观看会削弱其对潮汐节奏的铺陈，建议一次看完。</p></div>
+        </div>
+        <div class="step">
+          <span class="step-num">5</span>
+          <div><h3>看完再读导演阐述</h3><p>先看片再读手记，能避免被创作意图提前框定。多数站点会在条目页附阐述入口，读完后对拍摄条件的理解会具体很多。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <span class="section-sub">围绕片源、更新与选择的六个问题</span>
+      </div>
+      <div class="panel faq">
+        <details>
+          <summary>同性题材短片一般多久更新一次？</summary>
+          <div class="answer">没有统一节奏。综合短片站通常每月集中上架一批，纪录影像专站可能两个月才更新一次，创作者自发布社区则最不稳定但频率最高。判断时看该站是否公布排期，有排期的更值得追。</div>
+        </details>
+        <details>
+          <summary>剧情短片和纪录影像在观看体验上有什么区别？</summary>
+          <div class="answer">剧情短片通常 12—28 分钟，靠冲突和人物关系推进，节奏更紧凑；纪录影像多在 40 分钟以上，依赖跟拍素材的累积，需要观众接受较慢的信息释放。两者对注意力的要求方向不同，不是难易之分。</div>
+        </details>
+        <details>
+          <summary>第一次接触这类影像，从哪一部开始比较好？</summary>
+          <div class="answer">建议从《城市切片：地铁末班》这类 16 分钟的单集开始，篇幅短、独立成篇、无前置剧情。若更想看人物关系，可以换《五月海滩》，28 分钟，对白为主，理解门槛低。</div>
+        </details>
+        <details>
+          <summary>方言影像没有字幕还能看吗？</summary>
+          <div class="answer">取决于对白密度。对白少的作品即使无字幕也能靠画面理解；对白密集的县城或渔村题材，缺字幕会明显影响理解。上线后修订听译字幕的情况并不少见，可关注条目的字幕版本与更新时间。</div>
+        </details>
+        <details>
+          <summary>怎么判断一个条目值不值得花一小时？</summary>
+          <div class="answer">先看三项具体信息：创作年份、片长、是否附导演阐述。年份能反映创作阶段，片长决定时间投入，阐述能说明拍摄条件与取舍。三项齐全的条目，判断成本最低。</div>
+        </details>
+        <details>
+          <summary>同类型平台之间片库差别大吗？</summary>
+          <div class="answer">总量差别大，但重叠度不高。综合站条目多而杂，策展型小站片库可能只有几十条，却集中在实验影像和附手记的作品上。按题材找片时，小站反而更容易一次找齐同类。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <h2>观众评论</h2>
+        <span class="section-sub">来自条目页与映后讨论区</span>
+      </div>
+      <div class="panel comments">
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#2b8a7f">南</span><strong>南岸旧客</strong><span>12-03</span></div><p>《衣柜外的春天》那件旧外套的处理很克制，母亲几次想开口又停住，比直接吵架更有力。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c2503a">海</span><strong>海边第七排</strong><span>12-03</span></div><p>《潮线以北》我分两次看完的，第二次才进入状态。几乎没配乐这点一开始不适应，后来觉得是对的。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#a8792a">夜</span><strong>夜班公交</strong><span>12-02</span></div><p>《十点半以后》第二版字幕好很多，之前方言段落基本靠猜。这种修订挺重要的。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#1f5f5b">小</span><strong>小城放映员</strong><span>12-02</span></div><p>《城市切片》第 9 集是系列里最短的，但我觉得信息密度最高，清洁工那段镜头停了很久。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#6b5fa8">阿</span><strong>阿岚不熬夜</strong><span>12-01</span></div><p>《五月海滩》那段六分钟长镜头确实值得单独看一遍，但整体节奏我觉得偏慢，中段有点拖。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#2b8a7f">木</span><strong>木木看片</strong><span>12-01</span></div><p>「幕间放映室」片库是小，但每条都标了器材，对我这种想学拍摄的人很实用。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c2503a">陈</span><strong>陈年胶片</strong><span>11-30</span></div><p>《画家的楼》静止构图看多了会累，但楼道那几组确实好看，属于形式大于叙事的类型。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#a8792a">半</span><strong>半糖去冰</strong><span>11-30</span></div><p>想知道有没有类似《潮线以北》这种跟拍型的纪录影像推荐，渔村题材看完还想看同类的。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#1f5f5b">灯</span><strong>灯下读字幕</strong><span>11-29</span></div><p>方言影像没字幕真的劝退，尤其湘语那几段。希望更多站点把听译字幕当标配。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#6b5fa8">周</span><strong>周三场记</strong><span>11-29</span></div><p>「拾光影像」改成每周一更之后体验好多了，之前等一个月真的会忘掉剧情。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#2b8a7f">北</span><strong>北纬三十度</strong><span>11-28</span></div><p>《衣柜外的春天》结尾没给和解，我觉得是对的。过年题材太容易收成一个拥抱了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#c2503a">橘</span><strong>橘子汽水味</strong><span>11-28</span></div><p>《五月海滩》和《衣柜外的春天》题材差挺远，一个偏青春一个偏家庭，别混在一起比较。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#a8792a">慢</span><strong>慢速播放</strong><span>11-27</span></div><p>我更关心片长标注，超过一小时的纪录片我会专门留时间，标注清楚能省不少事。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#1f5f5b">林</span><strong>林间信号</strong><span>11-27</span></div><p>「南岸影像」公测看了几部，选片方向挺明确，但条目信息还比较简略，先观望。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#6b5fa8">一</span><strong>一只旧镜头</strong><span>11-26</span></div><p>《十点半以后》里台球厅那段对话特别自然，能听出不是台词，这种素材很难得。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar" style="background:#2b8a7f">远</span><strong>远处有雾</strong><span>11-26</span></div><p>建议先看导演阐述再决定要不要看片的人不少，我反而觉得反过来更好，先看片再看手记。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <h2>影像资讯</h2>
+        <a class="section-more" href="#updates">全部动态 →</a>
+      </div>
+      <div class="news-list">
+        <article class="news-card">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-yigui01/600/400" alt="《衣柜外的春天》导演阐述页面截图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="date">2026-12-03</div>
+            <h3>《衣柜外的春天》补上导演阐述</h3>
+            <p>说明旧外套道具来源与拍摄顺序，附两版分镜对照。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-shiguang02/600/400" alt="拾光影像更新节奏调整公告配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="date">2026-12-01</div>
+            <h3>拾光影像调整纪录影像更新节奏</h3>
+            <p>由每月两更改为每周一更，12 月起执行，首批排期已公布。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-nananya03/600/400" alt="南岸影像公测首页界面截图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="date">2026-11-29</div>
+            <h3>新站南岸影像开放公测</h3>
+            <p>首批上架 18 部华语短片，以同性题材与青春叙事为主。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-chaoxian04/600/400" alt="《潮线以北》线上放映活动海报" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="date">2026-11-28</div>
+            <h3>《潮线以北》加开线上放映场</h3>
+            <p>12 月 6 日 20:00 放映，映后设 30 分钟导演问答。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-chengshi05/600/400" alt="《城市切片》系列片头画面" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="date">2026-11-27</div>
+            <h3>《城市切片》系列累计更新至第 9 集</h3>
+            <p>题材从菜市场转向地铁末班，单集时长压缩到 16 分钟。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-piandan06/600/400" alt="年度片单专题征集页面配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="date">2026-11-26</div>
+            <h3>年度华语短片片单开始征集</h3>
+            <p>面向创作者与观众同时开放，12 月 20 日截止，1 月公布结果。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="related">
+      <div class="section-head">
+        <h2>延伸方向</h2>
+        <span class="section-sub">与本周片单互补的查找线索</span>
+      </div>
+      <div class="panel">
+        <div class="tag-index">
+          <a href="#picks">跨性别者日常纪录</a>
+          <a href="#picks">县城青年影像</a>
+          <a href="#picks">低成本长镜头短片</a>
+          <a href="#picks">无配乐纪录影像</a>
+          <a href="#picks">方言听译字幕作品</a>
+          <a href="#picks">映后问答实录</a>
+          <a href="#picks">实验影像器材清单</a>
+          <a href="#picks">系列短片单集独立</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 补充：榜单 -->
+    <section class="section" id="charts">
+      <div class="section-head">
+        <h2>本周榜单</h2>
+        <span class="section-sub">按条目页播放量与收藏增长排序</span>
+      </div>
+      <div class="panel charts">
+        <div class="chart-row"><span class="chart-rank">1</span><span class="chart-name">衣柜外的春天<small>林知远 · 剧情短片 · 22 分钟</small></span><span class="chart-val">收藏 +412</span></div>
+        <div class="chart-row"><span class="chart-rank">2</span><span class="chart-name">潮线以北<small>拾光影像 · 纪录影像 · 68 分钟</small></span><span class="chart-val">收藏 +338</span></div>
+        <div class="chart-row"><span class="chart-rank">3</span><span class="chart-name">五月海滩<small>苏禾 · 同性题材 · 28 分钟</small></span><span class="chart-val">收藏 +295</span></div>
+        <div class="chart-row"><span class="chart-rank">4</span><span class="chart-name">城市切片：地铁末班<small>系列第 9 集 · 16 分钟</small></span><span class="chart-val">收藏 +241</span></div>
+        <div class="chart-row"><span class="chart-rank">5</span><span class="chart-name">十点半以后<small>周野 · 城市纪录 · 45 分钟</small></span><span class="chart-val">收藏 +187</span></div>
+        <div class="chart-row"><span class="chart-rank">6</span><span class="chart-name">画家的楼<small>幕间放映室 · 实验影像 · 34 分钟</small></span><span class="chart-val">收藏 +126</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右侧辅助栏 -->
+  <aside class="aside-col" aria-label="辅助信息">
+    <div class="side-card">
+      <div class="side-title">片源查找</div>
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="输入片名或类型，如 潮线" aria-label="查找片名或类型">
+        <button class="search-btn" type="submit">查找</button>
+      </form>
+      <div class="search-result" id="searchResult" role="status" aria-live="polite"></div>
+    </div>
+
+    <div class="side-card">
+      <div class="side-title">本周热门条目</div>
+      <ul class="side-list">
+        <li><span class="si">1</span><a href="#picks">衣柜外的春天<br><small>剧情短片 · 22 分钟</small></a></li>
+        <li><span class="si">2</span><a href="#picks">潮线以北<br><small>纪录影像 · 68 分钟</small></a></li>
+        <li><span class="si">3</span><a href="#picks">五月海滩<br><small>同性题材 · 28 分钟</small></a></li>
+        <li><span class="si">4</span><a href="#picks">城市切片：地铁末班<br><small>系列第 9 集</small></a></li>
+        <li><span class="si">5</span><a href="#picks">十点半以后<br><small>城市纪录 · 45 分钟</small></a></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <div class="side-title">创作者的话</div>
+      <p class="creator-quote">「拍渔村最难的不是等待潮水，是让镜头里的人忘记你在拍。所以我们前两周基本没开机。」</p>
+      <div class="creator-by">——《潮线以北》导演，映后问答实录</div>
+    </div>
+
+    <div class="side-card">
+      <div class="side-title">平台收录进度</div>
+      <ul class="side-list">
+        <li><span class="si">✓</span><span>综合短片站 6 个<br><small>片库大、更新稳定</small></span></li>
+        <li><span class="si">✓</span><span>纪录影像专站 4 个<br><small>长片为主、节奏偏慢</small></span></li>
+        <li><span class="si">✓</span><span>策展型小站 4 个<br><small>附手记与映后记录</small></span></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#eaf5f3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="5" width="14" height="14" rx="2.5"/>
+              <path d="M16.5 10.2l5-2.9v9.4l-5-2.9z"/>
+              <path d="M6 9.5h4M6 12.5h3"/>
+            </svg>
+          </span>
+          <span class="brand-name">类似看巴士gv平台<small>SHORT FILM & DOC</small></span>
+        </div>
+        <p>持续记录华语短片、纪录影像与独立创作平台的片源结构、更新节奏与观看门槛，为选择同类平台提供可核对的参考。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#picks">片单精选</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#categories">分类入口</a></li>
+          <li><a href="#charts">本周榜单</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>参考与指南</h4>
+        <ul>
+          <li><a href="#deep">平台对比表</a></li>
+          <li><a href="#guide">观影路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">观众评论</a></li>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#overview">领域概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>本页信息依据各平台公开的片源结构与更新记录整理，条目热度、收藏与评分为示例数据，随站点调整同步修订。</span>
+      <span>© 2026 类似看巴士gv平台 · 内容整理与对比记录</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=1024){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var form=document.getElementById('searchForm');
+  var input=document.getElementById('searchInput');
+  var result=document.getElementById('searchResult');
+  var index=[
+    {t:'衣柜外的春天',k:'剧情短片 跨性别 家庭关系 22分钟 林知远',a:'#picks'},
+    {t:'潮线以北',k:'纪录影像 渔村迁移 长镜头 68分钟 拾光影像',a:'#picks'},
+    {t:'十点半以后',k:'城市纪录 县城青年 夜生活 45分钟 周野',a:'#picks'},
+    {t:'城市切片：地铁末班',k:'系列短片 公共交通 16分钟 第9集',a:'#picks'},
+    {t:'五月海滩',k:'同性题材 双男主 夏日 28分钟 苏禾',a:'#picks'},
+    {t:'画家的楼',k:'实验影像 旧城改造 34分钟 幕间放映室',a:'#picks'},
+    {t:'幕间放映室',k:'策展型小站 实验影像 器材清单',a:'#deep'},
+    {t:'拾光影像',k:'纪录影像专站 每周一更',a:'#deep'},
+    {t:'南岸影像',k:'新站 公测 同性题材 青春叙事',a:'#updates'},
+    {t:'方言影像',k:'听译字幕 粤语 湘语 闽南语',a:'#categories'},
+    {t:'导演阐述',k:'创作手记 映后问答 器材',a:'#deep'},
+    {t:'平台对比',k:'更新节奏 字幕 片源结构 策展逻辑',a:'#deep'}
+  ];
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var q=(input.value||'').trim().toLowerCase();
+      if(!q){
+        result.className='search-result show';
+        result.innerHTML='请输入片名或类型，例如「潮线」「纪录影像」「方言」。';
+        return;
+      }
+      var hits=index.filter(function(it){
+        return it.t.toLowerCase().indexOf(q)>-1||it.k.toLowerCase().indexOf(q)>-1;
+      });
+      result.className='search-result show';
+      if(!hits.length){
+        result.innerHTML='没有找到与「<b>'+q.replace(/[<>&]/g,'')+'</b>」匹配的条目，可试试「纪录」「短片」「字幕」等更短的关键词。';
+        return;
+      }
+      result.innerHTML='找到 '+hits.length+' 条：'+hits.map(function(h){
+        return '<a href="'+h.a+'" style="color:#1f5f5b;font-weight:600">'+h.t+'</a>';
+      }).join('、');
+    });
+  }
+})();
+</script>
+</body>
+  </html>
